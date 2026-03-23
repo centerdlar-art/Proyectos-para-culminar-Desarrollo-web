@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Empleados</title>
+    <link rel="stylesheet" href="empl.css">
+</head>
+<body>
+
+    <div class="caja">
+        <h1>👥 LISTA DE EMPLEADOS</h1>
+        
+        <div class="formulario">
+            <input type="text" id="nombre" placeholder="Nombre">
+            <input type="text" id="apellido" placeholder="Apellido">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="telefono" placeholder="Teléfono">
+            <input type="text" id="departamento" placeholder="Departamento">
+            <button onclick="agregarEmpleado()">Agregar Empleado</button>
+        </div>
+        
+        <div class="buscador">
+            <input type="text" id="buscador" placeholder="Buscar empleado..." onkeyup="buscarEmpleados()">
+        </div>
+        
+        <div id="listaEmpleados"></div>
+        
+        <div class="creditos">
+            <p>Creado por: <strong>David Rivero García</strong></p>
+            <p>Universidad Tecnológica de la Habana "José Antonio Hecheverría"</p>
+        </div>
+    </div>
+
+    <script src="letempleados.js"></script>
+</body>
+</html>

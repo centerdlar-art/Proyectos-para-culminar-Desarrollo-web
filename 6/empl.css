@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #4CAF50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.caja {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 600px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.formulario input {
+    padding: 10px;
+    font-size: 14px;
+    border: 2px solid lightgray;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.buscador {
+    margin: 20px 0;
+}
+
+.buscador input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 2px solid lightgray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.empleado {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.empleado-info {
+    flex: 1;
+}
+
+.empleado-info p {
+    margin: 5px 0;
+}
+
+.empleado-acciones button {
+    background-color: #f44336;
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.empleado-acciones button.editar {
+    background-color: #2196F3;
+}
+
+.creditos {
+    margin-top: 30px;
+    font-size: 12px;
+    color: gray;
+    border-top: 2px solid lightgray;
+    padding-top: 20px;
+    text-align: center;
+}

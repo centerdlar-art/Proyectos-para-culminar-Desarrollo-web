@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprobador de Palíndromos</title>
+    <link rel="stylesheet" href="pali.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>🔍 COMPROBADOR DE PALÍNDROMOS</h1>
+        
+        <p class="descripcion">
+            Un palíndromo es una palabra o frase que se lee igual al derecho y al revés.
+            <br>Ejemplos: "ana", "reconocer", "anita lava la tina"
+        </p>
+        
+        <div class="entrada-grupo">
+            <input 
+                type="text" 
+                id="textoEntrada" 
+                placeholder="Escribe una palabra o frase..."
+                autocomplete="off"
+            >
+            <button id="btnComprobar" class="btn">COMPROBAR</button>
+        </div>
+        
+        <div class="resultado" id="resultado"></div>
+        
+        <button id="btnLimpiar" class="btn-secundario">Limpiar</button>
+        
+        <div class="ejemplos">
+            <p>Prueba con:</p>
+            <div class="ejemplos-botones">
+                <button class="btn-ejemplo" data-ejemplo="ana">ana</button>
+                <button class="btn-ejemplo" data-ejemplo="reconocer">reconocer</button>
+                <button class="btn-ejemplo" data-ejemplo="anita lava la tina">anita lava la tina</button>
+                <button class="btn-ejemplo" data-ejemplo="hola mundo">hola mundo</button>
+            </div>
+        </div>
+        
+        <div class="creditos">
+            <p>Creado por: <strong>David Rivero García</strong></p>
+            <p>Universidad Tecnológica de la Habana "José Antonio Hecheverría"</p>
+        </div>
+    </div>
+    
+    
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lista de Tareas</title>
+    <link rel="stylesheet" href="hmrk.css">
+</head>
+<body>
+
+    <div class="caja">
+        <h1>📋 MI LISTA DE TAREAS</h1>
+        
+        <div class="agregar">
+            <input type="text" id="nuevaTarea" placeholder="Escribe una tarea">
+            <button onclick="agregarTarea()">Agregar</button>
+        </div>
+        
+        <div class="filtros">
+            <button onclick="mostrarTodas()">Todas</button>
+            <button onclick="mostrarPendientes()">Pendientes</button>
+            <button onclick="mostrarCompletadas()">Completadas</button>
+        </div>
+        
+        <div id="listaTareas"></div>
+        
+        <div class="creditos">
+            <p>Creado por: <strong>David Rivero García</strong></p>
+            <p>Universidad Tecnológica de la Habana "José Antonio Hecheverría"</p>
+        </div>
+    </div>
+
+    <script src="lettareas.js"></script>
+</body>
+</html>

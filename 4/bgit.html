@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de Perfiles GitHub</title>
+    <link rel="stylesheet" href="Untitled-8.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>
+            <i class="fab fa-github"></i>
+            Buscador de Perfiles GitHub
+        </h1>
+        
+        <p class="descripcion">
+            Introduce un nombre de usuario de GitHub para ver su perfil y repositorios
+        </p>
+        
+        <div class="buscador">
+            <div class="input-group">
+                <i class="fas fa-search icono-busqueda"></i>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Ej: octocat, facebook, google..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn" class="btn">
+                    <i class="fas fa-search"></i>
+                    Buscar
+                </button>
+            </div>
+        </div>
+        
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Buscando usuario...</p>
+        </div>
+        
+        <div id="error" class="error">
+            <i class="fas fa-exclamation-circle"></i>
+            <span id="errorMessage"></span>
+        </div>
+        
+        <div id="perfil" class="perfil"></div>
+        <div id="repos" class="repos"></div>
+        
+        <div class="ejemplos">
+            <p>Usuarios de ejemplo:</p>
+            <div class="ejemplos-botones">
+                <button class="btn-ejemplo" data-usuario="octocat">octocat</button>
+                <button class="btn-ejemplo" data-usuario="facebook">facebook</button>
+                <button class="btn-ejemplo" data-usuario="google">google</button>
+                <button class="btn-ejemplo" data-usuario="microsoft">microsoft</button>
+                <button class="btn-ejemplo" data-usuario="vuejs">vuejs</button>
+            </div>
+        </div>
+        
+        <div class="creditos">
+            <p>Creado por: <strong>David Rivero García</strong></p>
+            <p>Universidad Tecnológica de la Habana "José Antonio Hecheverría"</p>
+        </div>
+    </div>
+    
+  
+</body>
+</html>
